@@ -1,0 +1,26 @@
+{
+  "eos_id": "eos3le9",
+  "slug": "hepg2-mmv",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "status": "confidential",
+  "caveat": "The training data is confidential.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "none",
+  "data_match": "none",
+  "endpoints": [
+    {
+      "name": "ic50_hepg2_72h_5um_rank",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "The training data is confidential."
+    },
+    {
+      "name": "ic50_hepg2_72h_10um_rank",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "The training data is confidential."
+    }
+  ]
+}
